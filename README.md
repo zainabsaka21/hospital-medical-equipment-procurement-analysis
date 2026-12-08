@@ -65,7 +65,7 @@ The analysis evaluates the following key performance indicators:
 
 The dashboard presents the major findings of the analysis through visualisations covering procurement expenditure, equipment maintenance, supplier distribution, installation costs and equipment condition.
 
-![Hospital Medical Equipment Procurement Dashboard](Screenshot 2026-12-05 200540.png)
+![Hospital Medical Equipment Procurement Dashboard](Screenshot%202026-12-05%20200540.png)
 
 ## 8. Conclusion
 
